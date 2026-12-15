@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f0f5ff;
+    color: #34415e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #cbd6e8;
+}
+
+h1 {
+    color: #647cc5;
+    text-align: center;
+    font-size: 28px;
+}
+
+.descricao {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #cbd6e8;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+button {
+    background: #8298df;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #647cc5;
+}
+
+#progresso {
+    margin-top: 25px;
+    color: #647cc5;
+    font-weight: bold;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f5f7ff;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+li span {
+    flex: 1;
+}
+
+li.concluida span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+li input {
+    flex: none;
+    width: 18px;
+    height: 18px;
+}
+
+li button {
+    background: #e69aab;
+    padding: 8px 10px;
+}
+
+.rodape {
+    text-align: center;
+    color: #8298df;
+    margin-top: 25px;
+}
